@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+google-generativeai
+bandit
+faiss-cpu
+numpy
+sqlalchemy
+psycopg2-binary
+requests

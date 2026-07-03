@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# Environments
+.env
+.env.local
+.venv
+env/
+venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
